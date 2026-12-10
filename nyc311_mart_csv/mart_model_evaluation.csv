@@ -1,0 +1,5 @@
+model,MAE_log,RMSE_log,MAE_jam,RMSE_jam,MedAE_jam
+"RF + descriptor, agency, channel [Sep]",0.764,1.041,78.011,198.984,5.19
+"LR + descriptor, agency, channel [Sep]",0.772,1.054,77.068,196.28,5.119
+Random Forest [Sep],0.784,1.05,80.697,213.192,4.979
+Linear Regression [Sep],0.786,1.068,78.074,199.143,5.161
